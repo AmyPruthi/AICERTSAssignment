@@ -1,0 +1,23 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="AI CERTs Learner Portal Automation Suite" verbose="1" preserve-order="true">
+
+    <test name="EndToEndFlow">
+        <classes>
+            <!-- Sign-Up Test -->
+            <class name="testCases.TC_SignUpTest" />
+            
+            <!-- Login Test -->
+            <class name="testCases.TC_LoginTest" />
+            
+            <!-- OTP Verification Test -->
+            <class name="testCases.TC_OTPVerificationTest" />
+            
+            <!-- Dashboard Access Test -->
+            <class name="testCases.TC_DashboardAccessTest" />
+            
+            <!-- Course Modes Test -->
+            <class name="testCases.TC_CourseModesTest" />
+        </classes>
+    </test>
+
+</suite>
